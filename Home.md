@@ -1,1 +1,1 @@
-![](http://postimg.org/image/8dtvl5pgd/)Welcome to the PhotoFi wiki!
+![](http://s30.postimg.org/lhzfxuhi9/10362534_1586834811552060_274341508271263573_n.jpg)
